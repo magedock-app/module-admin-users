@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="MageDock\AdminUsers\Api\UserManagementInterface" type="MageDock\AdminUsers\Model\UserManagement"/>
+    <preference for="MageDock\AdminUsers\Api\RoleManagementInterface" type="MageDock\AdminUsers\Model\RoleManagement"/>
+    <type name="MageDock\Core\Model\ExtensionPool">
+        <arguments>
+            <argument name="extensions" xsi:type="array">
+                <item name="admin_users" xsi:type="object">MageDock\AdminUsers\Model\Extension</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

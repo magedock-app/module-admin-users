@@ -1,0 +1,28 @@
+{
+    "name": "magedock/module-admin-users",
+    "description": "MageDock AdminUsers: Admin users and roles for the MageDock app.",
+    "type": "magento2-module",
+    "version": "0.1.0",
+    "license": "OSL-3.0",
+    "require": {
+        "php": "~8.2.0||~8.3.0||~8.4.0",
+        "magedock/module-core": "^0.1.0",
+        "magento/framework": "*",
+        "magento/module-user": "*",
+        "magento/module-authorization": "*",
+        "magento/module-backend": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MageDock\\AdminUsers\\": ""
+        }
+    },
+    "homepage": "https://magedock.app",
+    "support": {
+        "issues": "https://github.com/magedock-app/module-admin-users/issues",
+        "source": "https://github.com/magedock-app/module-admin-users"
+    }
+}

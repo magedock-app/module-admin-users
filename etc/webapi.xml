@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Webapi:etc/webapi.xsd">
+    <route url="/V1/magedock/admin-users" method="GET">
+        <service class="MageDock\AdminUsers\Api\UserManagementInterface" method="getList"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-users/locked" method="GET">
+        <service class="MageDock\AdminUsers\Api\UserManagementInterface" method="getLocked"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-users/unlock" method="POST">
+        <service class="MageDock\AdminUsers\Api\UserManagementInterface" method="unlock"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-users/save" method="PUT">
+        <service class="MageDock\AdminUsers\Api\UserManagementInterface" method="save"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-users/delete" method="POST">
+        <service class="MageDock\AdminUsers\Api\UserManagementInterface" method="delete"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-users/:userId" method="GET">
+        <service class="MageDock\AdminUsers\Api\UserManagementInterface" method="get"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-roles" method="GET">
+        <service class="MageDock\AdminUsers\Api\RoleManagementInterface" method="getList"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-roles/save" method="PUT">
+        <service class="MageDock\AdminUsers\Api\RoleManagementInterface" method="save"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-roles/delete" method="POST">
+        <service class="MageDock\AdminUsers\Api\RoleManagementInterface" method="delete"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+    <route url="/V1/magedock/admin-roles/:roleId" method="GET">
+        <service class="MageDock\AdminUsers\Api\RoleManagementInterface" method="get"/>
+        <resources><resource ref="MageDock_AdminUsers::permissions"/></resources>
+    </route>
+</routes>

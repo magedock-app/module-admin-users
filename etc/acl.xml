@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <resource id="MageDock_Core::api">
+                    <!-- On top of these, the admin's own resources apply (All Users, User Roles, Locked Users). -->
+                    <resource id="MageDock_AdminUsers::permissions" title="Permissions" sortOrder="60"/>
+                </resource>
+            </resource>
+        </resources>
+    </acl>
+</config>
